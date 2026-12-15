@@ -1,4 +1,3 @@
-
 import { Link, Route, Routes } from 'react-router-dom';
 import { CoursesProvider } from './hooks/useCourses';
 import HomePage from './pages/HomePage';
