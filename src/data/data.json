@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "title": "HTML và CSS cơ bản",
+    "category": "Web Development",
+    "instructor": "Nguyễn Minh Anh",
+    "price": 150000,
+    "duration": "4 tuần",
+    "level": "Cơ bản",
+    "description": "Học cách xây dựng cấu trúc và giao diện website bằng HTML và CSS.",
+    "lessons": ["Làm quen HTML", "Các thẻ HTML", "CSS cơ bản", "Flexbox", "Responsive"]
+  },
+  {
+    "id": 2,
+    "title": "JavaScript từ cơ bản đến nâng cao",
+    "category": "Programming",
+    "instructor": "Trần Quốc Bảo",
+    "price": 250000,
+    "duration": "6 tuần",
+    "level": "Cơ bản",
+    "description": "Nắm vững JavaScript và cách tạo tương tác cho website.",
+    "lessons": ["Biến và kiểu dữ liệu", "Hàm", "Mảng", "DOM", "ES6"]
+  },
+  {
+    "id": 3,
+    "title": "React dành cho người mới",
+    "category": "Frontend",
+    "instructor": "Lê Hoàng Nam",
+    "price": 350000,
+    "duration": "8 tuần",
+    "level": "Trung cấp",
+    "description": "Xây dựng giao diện hiện đại với React và Hooks.",
+    "lessons": ["JSX", "Component", "Props", "State", "Hooks"]
+  },
+  {
+    "id": 4,
+    "title": "TypeScript thực hành",
+    "category": "Programming",
+    "instructor": "Phạm Thu Hà",
+    "price": 280000,
+    "duration": "5 tuần",
+    "level": "Trung cấp",
+    "description": "Viết mã JavaScript an toàn hơn với TypeScript.",
+    "lessons": ["Kiểu dữ liệu", "Interface", "Generic", "Union Types", "Thực hành"]
+  },
+  {
+    "id": 5,
+    "title": "Python cho người mới bắt đầu",
+    "category": "Programming",
+    "instructor": "Võ Thành Đạt",
+    "price": 200000,
+    "duration": "6 tuần",
+    "level": "Cơ bản",
+    "description": "Làm quen lập trình Python qua bài tập thực tế.",
+    "lessons": ["Cú pháp", "Biến", "Điều kiện", "Vòng lặp", "Hàm"]
+  },
+  {
+    "id": 6,
+    "title": "Thiết kế UI/UX căn bản",
+    "category": "Design",
+    "instructor": "Nguyễn Khánh Linh",
+    "price": 320000,
+    "duration": "5 tuần",
+    "level": "Cơ bản",
+    "description": "Tìm hiểu quy trình thiết kế trải nghiệm người dùng.",
+    "lessons": ["Nguyên lý UI", "UX Research", "Wireframe", "Prototype", "Usability"]
+  },
+  {
+    "id": 7,
+    "title": "Figma từ A đến Z",
+    "category": "Design",
+    "instructor": "Đỗ Ngọc Mai",
+    "price": 180000,
+    "duration": "4 tuần",
+    "level": "Cơ bản",
+    "description": "Thiết kế giao diện và prototype bằng Figma.",
+    "lessons": ["Làm quen Figma", "Frame", "Component", "Auto Layout", "Prototype"]
+  },
+  {
+    "id": 8,
+    "title": "Node.js và Express",
+    "category": "Backend",
+    "instructor": "Bùi Anh Tuấn",
+    "price": 390000,
+    "duration": "8 tuần",
+    "level": "Nâng cao",
+    "description": "Xây dựng máy chủ và REST API với Node.js.",
+    "lessons": ["Node.js", "NPM", "Express", "REST API", "Middleware"]
+  },
+  {
+    "id": 9,
+    "title": "SQL và cơ sở dữ liệu",
+    "category": "Database",
+    "instructor": "Nguyễn Đức Huy",
+    "price": 260000,
+    "duration": "5 tuần",
+    "level": "Cơ bản",
+    "description": "Thiết kế và truy vấn cơ sở dữ liệu quan hệ.",
+    "lessons": ["Database", "SELECT", "JOIN", "GROUP BY", "Thiết kế bảng"]
+  },
+  {
+    "id": 10,
+    "title": "Git và GitHub thực hành",
+    "category": "Tools",
+    "instructor": "Trần Minh Khoa",
+    "price": 120000,
+    "duration": "3 tuần",
+    "level": "Cơ bản",
+    "description": "Quản lý mã nguồn và cộng tác dự án bằng GitHub.",
+    "lessons": ["Git cơ bản", "Commit", "Branch", "Merge", "Pull Request"]
+  },
+  {
+    "id": 11,
+    "title": "Lập trình Java cơ bản",
+    "category": "Programming",
+    "instructor": "Lê Thành Trung",
+    "price": 290000,
+    "duration": "7 tuần",
+    "level": "Cơ bản",
+    "description": "Làm quen lập trình hướng đối tượng với Java.",
+    "lessons": ["Cú pháp Java", "Biến", "Điều kiện", "Class", "Kế thừa"]
+  },
+  {
+    "id": 12,
+    "title": "C++ nền tảng",
+    "category": "Programming",
+    "instructor": "Phạm Hoàng Long",
+    "price": 270000,
+    "duration": "6 tuần",
+    "level": "Cơ bản",
+    "description": "Học tư duy lập trình và cấu trúc dữ liệu với C++.",
+    "lessons": ["Cú pháp", "Biến", "Con trỏ", "Mảng", "Hàm"]
+  },
+  {
+    "id": 13,
+    "title": "Digital Marketing căn bản",
+    "category": "Marketing",
+    "instructor": "Nguyễn Hà My",
+    "price": 230000,
+    "duration": "4 tuần",
+    "level": "Cơ bản",
+    "description": "Tìm hiểu các kênh và chiến lược tiếp thị số.",
+    "lessons": ["Marketing tổng quan", "SEO", "Content", "Social Media", "Phân tích"]
+  },
+  {
+    "id": 14,
+    "title": "SEO website thực chiến",
+    "category": "Marketing",
+    "instructor": "Vũ Quốc Việt",
+    "price": 310000,
+    "duration": "5 tuần",
+    "level": "Trung cấp",
+    "description": "Tối ưu website cho công cụ tìm kiếm.",
+    "lessons": ["Keyword Research", "On-page SEO", "Technical SEO", "Backlink", "Đo lường"]
+  },
+  {
+    "id": 15,
+    "title": "Excel cho công việc văn phòng",
+    "category": "Office",
+    "instructor": "Đặng Thu Trang",
+    "price": 160000,
+    "duration": "4 tuần",
+    "level": "Cơ bản",
+    "description": "Sử dụng Excel để xử lý và phân tích dữ liệu.",
+    "lessons": ["Giao diện Excel", "Hàm cơ bản", "IF", "VLOOKUP", "Biểu đồ"]
+  },
+  {
+    "id": 16,
+    "title": "PowerPoint chuyên nghiệp",
+    "category": "Office",
+    "instructor": "Hoàng Ngọc Ánh",
+    "price": 140000,
+    "duration": "3 tuần",
+    "level": "Cơ bản",
+    "description": "Tạo bài thuyết trình rõ ràng và chuyên nghiệp.",
+    "lessons": ["Bố cục", "Màu sắc", "Typography", "Animation", "Thực hành"]
+  },
+  {
+    "id": 17,
+    "title": "Cybersecurity nhập môn",
+    "category": "Security",
+    "instructor": "Đỗ Thành Công",
+    "price": 360000,
+    "duration": "7 tuần",
+    "level": "Trung cấp",
+    "description": "Tìm hiểu các nguyên tắc cơ bản về an toàn thông tin.",
+    "lessons": ["Bảo mật", "Mật khẩu", "Mạng máy tính", "Mã hóa", "An toàn dữ liệu"]
+  },
+  {
+    "id": 18,
+    "title": "Phân tích dữ liệu với Python",
+    "category": "Data",
+    "instructor": "Nguyễn Gia Bảo",
+    "price": 420000,
+    "duration": "8 tuần",
+    "level": "Nâng cao",
+    "description": "Xử lý và phân tích dữ liệu bằng Python.",
+    "lessons": ["NumPy", "Pandas", "Làm sạch dữ liệu", "Phân tích", "Trực quan hóa"]
+  },
+  {
+    "id": 19,
+    "title": "Responsive Web Design",
+    "category": "Frontend",
+    "instructor": "Trần Ngọc Sơn",
+    "price": 220000,
+    "duration": "4 tuần",
+    "level": "Trung cấp",
+    "description": "Thiết kế website tương thích nhiều kích thước màn hình.",
+    "lessons": ["Mobile First", "Media Query", "Flexbox", "Grid", "Responsive"]
+  },
+  {
+    "id": 20,
+    "title": "Kiểm thử phần mềm cơ bản",
+    "category": "Testing",
+    "instructor": "Lê Phương Thảo",
+    "price": 240000,
+    "duration": "5 tuần",
+    "level": "Cơ bản",
+    "description": "Tìm hiểu quy trình và kỹ thuật kiểm thử phần mềm.",
+    "lessons": ["Testing tổng quan", "Test Case", "Bug Report", "Manual Testing", "Regression Testing"]
+  }
+]
